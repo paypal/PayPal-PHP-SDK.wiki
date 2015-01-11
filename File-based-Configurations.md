@@ -84,6 +84,6 @@ catch (\PayPal\Exception\PPConnectionException $ex) {
 }
     ```
 
-7. You can view the completed file here : [[ third.php | https://gist.github.com/jaypatel512/3861355780aedd694b89 ]] and [sdk_config.ini](https://gist.github.com/jaypatel512/0af613871ea499985022)
+7. You can view the completed file here : [[ third.php | https://gist.github.com/jaypatel512/94e626b684f6fefa5078 ]] and [sdk_config.ini](https://gist.github.com/jaypatel512/0af613871ea499985022)
 
 Basically, we substituted apiContext object, with `sdk_config.ini`. This allows you to provide your configurations by file based .ini file. The most important benefit to this is it eliminates the need to crete an apiContext object, and pass it on for each call. 
