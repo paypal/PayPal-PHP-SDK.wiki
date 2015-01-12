@@ -30,4 +30,4 @@ Generating autoload files
 
 ## Next Step
 
-- [[ Checkout Samples | Samples ]]
+- [[ Making First Call ]]
