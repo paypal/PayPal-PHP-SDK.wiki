@@ -1,4 +1,4 @@
-PayPal-PHP-SDK allows you to configure the SDKs to your need. There are many configurations available. In this step, we will add more configurations to our `first.php` that we created when making the first call to PayPal using our SDK. 
+PayPal-PHP-SDK allows you to configure the SDKs to your need. There are many configurations available. In this step, we will add more configurations to our `first.php` that we created when [ making the first call to PayPal using our SDK.](Making-First-Call)
 
 ## Instructions
 
@@ -40,4 +40,4 @@ This is one of the configuration SDK provides. There are many other configuratio
 
 ## Next Step
 
-* [[ Passing Data ]]
+* [[ Running Samples | Samples ]]
