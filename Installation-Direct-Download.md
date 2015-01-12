@@ -15,4 +15,4 @@ cd project
 
 ## Next Step
 
-- [[ Checkout Samples | Samples ]]
+- [[ Making First Call ]]
