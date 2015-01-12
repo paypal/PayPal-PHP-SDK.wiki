@@ -1,4 +1,4 @@
-Now as we are able to make first call, add configuration, and found different ways to add data to object, this page explains if we could add configurations differently. 
+Now as we are able to [[ make first call | Making-First-Call]], [[ add configuration | Adding-Configurations ]], and found different ways to [[ add data | Passing-Data ]] to object, this page explains if we could add configurations differently. 
 
 In PayPal SDK, you can also create a .ini configuration file, and use it to pass configurations to our SDK. 
 
