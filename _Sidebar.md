@@ -4,15 +4,15 @@
 * [[ Installation ]]
     * [[ Composer | Installation-Composer ]]
     * [[ Direct Download | Installation-Direct-Download ]]
-* [[ Samples ]]
 * [[ Breaking Changes | Breaking-Changes---1.0.0 ]] __(new)__
 
 **Using Our SDK**
 
 1. [[ Making Your First Call | Making-First-Call ]]
 2. [[ Adding Configurations | Adding-Configurations ]]
-3. [[ Passing Data ]]
-4. [[ File based Configurations ]]
+3. [[ Samples ]]
+4. [[ Passing Data ]]
+5. [[ File based Configurations ]]
 
 **Configurations**
 
