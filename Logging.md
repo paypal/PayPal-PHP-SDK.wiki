@@ -1,5 +1,8 @@
 Logging allows developers to track activities happening inside the code. You could enable logging for PayPal SDK. The instructions to enable logging, or any other configuration is described in [[ Adding Configuration Tutorial | Adding-Configurations]]
 
+## WARNING
+> Please note that logging with FINE level prints request, response and headers irrespective of mode. Please make sure you use ERROR or WARN level for live environments, and use FINE with extreme caution.
+
 ## Configurations
 * `log.LogEnabled`
     * __Options__ : true, false
