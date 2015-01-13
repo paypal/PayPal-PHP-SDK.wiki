@@ -9,4 +9,4 @@ Logging allows developers to track activities happening inside the code. You cou
     * When using a relative path, the log file is created relative to the .php file that is the entry point for this request. You can also provide an absolute path here
 
 * `log.logLevel`
-    * Logging level can be one of FINE, INFO, WARN or ERROR. Logging is most verbose in the 'FINE' level and decreases as you proceed towards ERROR
+    * Logging level can be one of FINE, INFO, WARN or ERROR. Logging is most verbose in the 'FINE' level and decreases as you proceed towards ERROR. WARN or ERROR would be a recommended option for live environments.
