@@ -42,7 +42,7 @@ try {
     $creditCard->create($apiContext);
     echo $creditCard;
 }
-catch (\PayPal\Exception\PPConnectionException $ex) {
+catch (\PayPal\Exception\PayPalConnectionException $ex) {
     echo $ex;
 }
 
