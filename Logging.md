@@ -1,7 +1,9 @@
 Logging allows developers to track activities happening inside the code. You could enable logging for PayPal SDK. The instructions to enable logging, or any other configuration is described in [[ Adding Configuration Tutorial | Adding-Configurations]]
 
+Recently, we have introduced `DEBUG` level in Logging. We also deprecated `FINE` level. Also, Logging modes will depend on `mode`, which represents if the call will be made to sandbox or live. Here are the options:
+
 ## WARNING
-> Please note that logging with FINE level prints request, response and headers irrespective of mode. Please make sure you use ERROR or WARN level for live environments, and use FINE with extreme caution.
+> Please note that logging with DEBUG level prints request, response and headers. Please make sure you use INFO, ERROR or WARN level for live environments, and use DEBUG with extreme caution, in sandbox mode.
 
 ## Configurations
 * `log.LogEnabled`
@@ -12,4 +14,12 @@ Logging allows developers to track activities happening inside the code. You cou
     * When using a relative path, the log file is created relative to the .php file that is the entry point for this request. You can also provide an absolute path here
 
 * `log.logLevel`
-    * Logging level can be one of FINE, INFO, WARN or ERROR. Logging is most verbose in the 'FINE' level and decreases as you proceed towards ERROR. WARN or ERROR would be a recommended option for live environments.
+    * Logging level options are based on mode on which SDK is running. Please refer to Logging Levels section of this page to determine. Logging is most verbose in the `DEBUG` level and decreases as you proceed towards `ERROR`. `WARN` or `ERROR` would be a recommended option for live environments.
+
+## Logging Levels
+* Sandbox Mode
+    * `DEBUG`, `INFO`, `WARN`, `ERROR`.
+    * Please note that, `DEBUG` is only allowed in `sandbox` mode. It will throw a warning, and reduce the level to `INFO` if set in `live` mode.
+* Live Mode
+    * `INFO`, `WARN`, `ERROR`
+    * ~~`DEBUG`~~ mode is not allowed in live environment. It will throw a warning, and reduce the level to `INFO` if set in `live` mode.
