@@ -1,1 +1,1 @@
-[[ Home ]] | [[ Installation ]] | [[ Samples ]] | [[ Making Your First Call | Making-First-Call ]] | [API Reference](https://developer.paypal.com/webapps/developer/docs/api/) | [Report issues](https://github.com/paypal/PayPal-PHP-SDK/issues)
+[[ Home ]] | [[ Installation ]] | [[ Samples ]] | [[ Making Your First Call | Making-First-Call ]] | [PHP Source Docs](http://paypal.github.io/PayPal-PHP-SDK/) | [Report issues](https://github.com/paypal/PayPal-PHP-SDK/issues)
