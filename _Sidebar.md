@@ -27,6 +27,7 @@
 
 **External Links**
 * [Sample Source Codes](http://htmlpreview.github.io/?https://github.com/paypal/PayPal-PHP-SDK/blob/master/sample/index.php)
+* [PHP Source Documentation](http://paypal.github.io/PayPal-PHP-SDK/)
 * [API Reference](https://developer.paypal.com/webapps/developer/docs/api/)
 * [Report issues](https://github.com/paypal/PayPal-PHP-SDK/issues)
 * [Demo Website](https://github.com/paypal/rest-api-sample-app-php)
