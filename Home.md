@@ -14,5 +14,12 @@ In this wiki, we will talk about installing, checking out samples, setting up di
 - Introduced `DEBUG` level to logging. Deprecated `FINE`. Ability to restrict `DEBUG` level on `live` mode. [Read More](https://github.com/paypal/PayPal-PHP-SDK/wiki/Logging).
 - Checkout the latest 1.0.0 release. Here are all the [[ breaking Changes in v1.0.0 | Breaking-Changes---1.0.0 ]] if you are migrating from older versions.
 
+##Quick Links    
+* [Sample Source Codes](http://htmlpreview.github.io/?https://github.com/paypal/PayPal-PHP-SDK/blob/master/sample/index.php)
+* [PHP Source Documentation](http://paypal.github.io/PayPal-PHP-SDK/)
+* [API Reference](https://developer.paypal.com/webapps/developer/docs/api/)
+* [Report issues](https://github.com/paypal/PayPal-PHP-SDK/issues)
+* [Demo Website](https://github.com/paypal/rest-api-sample-app-php)
+
 ## SDK Status
 [![Build Status](https://travis-ci.org/paypal/PayPal-PHP-SDK.png?branch=master)](https://travis-ci.org/paypal/PayPal-PHP-SDK) [![Coverage Status](https://img.shields.io/coveralls/paypal/PayPal-PHP-SDK.svg)](https://coveralls.io/r/paypal/PayPal-PHP-SDK?branch=master)
