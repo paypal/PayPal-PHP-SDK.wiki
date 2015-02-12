@@ -54,7 +54,7 @@ If you are looking for a full fledged application that uses the new RESTful APIs
 
 ## Viewing Samples
 
-Using the [htmlpreview](https://github.com/htmlpreview/htmlpreview.github.com) tool you can now [view sample source codes here](http://htmlpreview.github.io/?https://github.com/paypal/PayPal-PHP-SDK/blob/master/sample/index.php)
+You can now [view sample source codes here](http://paypal.github.io/PayPal-PHP-SDK/sample/)
 ## Next Step
 
 * [[  Different ways to pass data | Passing-Data ]]
