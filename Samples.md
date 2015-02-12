@@ -1,5 +1,8 @@
 This sample project is a simple web app that you can explore to understand what each PayPal APIs can do for you. Irrespective of how you [[installed your SDK | Installation ]], you should be able to get the samples running by following the instructions below:
 
+## Viewing Sample Code
+You can [view sample source codes here](http://paypal.github.io/PayPal-PHP-SDK/sample/). However, we recommend you run samples locally to get a better idea.
+
 ## Instructions
 
 If you are running PHP 5.4 or greater, PHP provides a [[ built-in support | http://php.net/manual/en/features.commandline.webserver.php]] for hosting PHP sites.
@@ -52,9 +55,6 @@ php -f payments/CreatePaymentUsingSavedCard.php
 
 If you are looking for a full fledged application that uses the new RESTful APIs, check out the Pizza store sample app at https://github.com/paypal/rest-api-sample-app-php
 
-## Viewing Samples
-
-You can now [view sample source codes here](http://paypal.github.io/PayPal-PHP-SDK/sample/)
 ## Next Step
 
 * [[  Different ways to pass data | Passing-Data ]]
