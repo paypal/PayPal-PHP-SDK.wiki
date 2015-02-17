@@ -19,10 +19,6 @@ In this wiki, we will talk about installing, checking out samples, setting up di
 ##Quick Links  
 * [ PayPal-PHP-SDK Home Page](http://paypal.github.io/PayPal-PHP-SDK/)  
 * [Sample Source Codes](http://paypal.github.io/PayPal-PHP-SDK/sample/)
-* [PHP Source Documentation](http://paypal.github.io/PayPal-PHP-SDK/docs/)
-* [API Reference](https://developer.paypal.com/webapps/developer/docs/api/)
-* [Report issues](https://github.com/paypal/PayPal-PHP-SDK/issues)
-* [Demo Website](https://github.com/paypal/rest-api-sample-app-php)
 
 ## SDK Status
 [![Build Status](https://travis-ci.org/paypal/PayPal-PHP-SDK.png?branch=master)](https://travis-ci.org/paypal/PayPal-PHP-SDK) [![Coverage Status](https://img.shields.io/coveralls/paypal/PayPal-PHP-SDK.svg)](https://coveralls.io/r/paypal/PayPal-PHP-SDK?branch=master)
