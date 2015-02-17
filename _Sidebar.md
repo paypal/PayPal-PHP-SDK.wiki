@@ -26,6 +26,7 @@
 * [[ Contributing to SDK | Contributing ]]
 
 **External Links**
+* [ PayPal-PHP-SDK Home Page](http://paypal.github.io/PayPal-PHP-SDK/)
 * [Sample Source Codes](http://paypal.github.io/PayPal-PHP-SDK/sample/)
 * [PHP Source Documentation](http://paypal.github.io/PayPal-PHP-SDK/)
 * [API Reference](https://developer.paypal.com/webapps/developer/docs/api/)
