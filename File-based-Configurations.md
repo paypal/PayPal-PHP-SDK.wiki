@@ -4,7 +4,7 @@ In PayPal SDK, you can also create a .ini configuration file, and use it to pass
 
 ## Instructions
 
-First, create a file called `third.php` in your project root directory.
+First, create a file called `third.php` in your project root directory. You could alternatively copy the completed file here : [[ third.php | https://gist.github.com/jaypatel512/94e626b684f6fefa5078 ]] and [sdk_config.ini](https://gist.github.com/jaypatel512/0af613871ea499985022)
 
 1. Autoload the SDK Package. This will include all the files and classes to your autoloader. Please note, If your downloaded our SDK using composer, replace `PayPal-PHP-SDK` with `vendor`. This applies for all sample code in our SDK.
 
@@ -83,7 +83,5 @@ catch (\PayPal\Exception\PayPalConnectionException $ex) {
     ]
 }
     ```
-
-7. You can view the completed file here : [[ third.php | https://gist.github.com/jaypatel512/94e626b684f6fefa5078 ]] and [sdk_config.ini](https://gist.github.com/jaypatel512/0af613871ea499985022)
 
 Basically, we substituted apiContext object, with `sdk_config.ini`. This allows you to provide your configurations by file based .ini file. The most important benefit to this is it eliminates the need to crete an apiContext object, and pass it on for each call. 
