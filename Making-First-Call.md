@@ -2,7 +2,7 @@ Once you have completed the [[Installation]], we could make the first call. To w
 
 ## Instructions
 
-First, Create file `first.php` in our project root location
+First, Create file `first.php` in our project root location. You could alternatively copy the completed file here : [[ first.php | https://gist.github.com/jaypatel512/3861355780aedd694b89 ]]
 
 1. Autoload the SDK Package. This will include all the files and classes to your autoloader. Please note, If your downloaded our SDK using composer, replace `PayPal-PHP-SDK` with `vendor`. This applies for all sample code in our SDK.
 
@@ -83,8 +83,6 @@ catch (\PayPal\Exception\PayPalConnectionException $ex) {
     ]
 }
     ```
-
-6. You can view the completed file here : [[ first.php | https://gist.github.com/jaypatel512/3861355780aedd694b89 ]]
 
 ##### NOTE
 
