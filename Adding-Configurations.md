@@ -2,7 +2,7 @@ PayPal-PHP-SDK allows you to configure the SDKs to your need. There are many con
 
 ## Instructions
 
-First, make a copy of `first.php` and name it `second.php`.
+First, make a copy of `first.php` and name it `second.php`. You could alternatively copy the completed file here : [[ second.php | https://gist.github.com/jaypatel512/a2b037ab5ddc51fa7280 ]]
 
 1. Open `second.php` and locate the code that creates a new instance of $apiContext. ApiContext object is a context object that holds/relates to configurations that you want to pass to each request to PayPal SDK. Add the following code immediately after that.
 
@@ -28,7 +28,6 @@ $apiContext->setConfig(
 
 [10-01-2015 10:35:52] PayPal\Core\PPHttpConnection: FINE: Response : {"id":"CARD-11Y42351896982736KSYZWOA","state":"ok","type":"visa","number":"xxxxxxxxxxxx0331","expire_month":"11","expire_year":"2019","first_name":"Joe","last_name":"Shopper","valid_until":"2018-01-09T00:00:00Z","create_time":"2015-01-10T21:35:52Z","update_time":"2015-01-10T21:35:52Z","links":[{"href":"https://api.sandbox.paypal.com/v1/vault/credit-card/CARD-11Y42351896982736KSYZWOA","rel":"self","method":"GET"},{"href":"https://api.sandbox.paypal.com/v1/vault/credit-card/CARD-11Y42351896982736KSYZWOA","rel":"delete","method":"DELETE"},{"href":"https://api.sandbox.paypal.com/v1/vault/credit-card/CARD-11Y42351896982736KSYZWOA","rel":"patch","method":"PATCH"}]}
     ```
-3. You can view the completed file here : [[ second.php | https://gist.github.com/jaypatel512/a2b037ab5ddc51fa7280 ]]
 
 Basically, what we did was told SDK to `enable` Logging, and write logs with `FINE` to `PayPal.log`. You can change those settings, and achieve desired result. 
 
