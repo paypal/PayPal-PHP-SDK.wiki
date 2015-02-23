@@ -1,4 +1,4 @@
-[**composer**](https://getcomposer.org/) is the recommended way to install the SDK. If you do not have composer already installed in your computer, you can download composer using instructions on [Composer Official Website.](https://getcomposer.org/download/). Alternatively, if you prefer not to use Composer, and want to install our SDK, you can do so by [[ doing a direct download | Installation-Direct-Download ]]
+[**composer**](https://getcomposer.org/) is the recommended way to install the SDK. Alternatively, if you prefer not to use Composer, but want to install our SDK, you can do so by [[ doing a direct download | Installation-Direct-Download ]]
 
 Currently, Paypal PHP Rest API SDK is available at [https://packagist.org](https://packagist.org/packages/paypal/rest-api-sdk-php). To use it in your project, you need to include it as a dependency in your project composer.json file.
 
@@ -25,7 +25,7 @@ Writing lock file
 Generating autoload files
     ```
 
-4. This is how your directory structure would look like
+4. This is how your directory structure would look like. That's it. You have PayPal PHP SDK installed.
 [[/images/tree-composer.jpg]]
 
 ## Next Step
