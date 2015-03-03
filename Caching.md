@@ -7,7 +7,7 @@ To re-use the access token, if Caching is enabled, we store the access token int
     * __Options__ : true, false
     * Enables Caching if true
 
-* `cache.fileName`
+* `cache.FileName`
     * When using a relative path, the cache file is created relative to the .php file that is the entry point for this request. You can also provide an absolute path here
 
 > __PLEASE NOTE__    
