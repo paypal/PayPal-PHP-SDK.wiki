@@ -18,6 +18,7 @@ Our [PayPal-PHP-SDK Page](http://paypal.github.io/PayPal-PHP-SDK/) includes all 
 - Introduced `DEBUG` level to logging. Deprecated `FINE`. Ability to restrict `DEBUG` level on `live` mode. [Read More](https://github.com/paypal/PayPal-PHP-SDK/wiki/Logging).
 
 ##Quick Links  
+* [[ Going Live ]]
 * [ PayPal-PHP-SDK Home Page](http://paypal.github.io/PayPal-PHP-SDK/)  
 * [Sample Source Codes](http://paypal.github.io/PayPal-PHP-SDK/sample/)
 
