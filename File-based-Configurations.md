@@ -84,4 +84,8 @@ catch (\PayPal\Exception\PayPalConnectionException $ex) {
 }
     ```
 
-Basically, we substituted apiContext object, with `sdk_config.ini`. This allows you to provide your configurations by file based .ini file. The most important benefit to this is it eliminates the need to crete an apiContext object, and pass it on for each call. 
+Basically, we substituted apiContext object, with `sdk_config.ini`. This allows you to provide your configurations by file based .ini file. The most important benefit to this is it eliminates the need to crete an apiContext object, and pass it on for each call.
+
+## Next Step
+
+* [[Go live and profit| Going Live]]
