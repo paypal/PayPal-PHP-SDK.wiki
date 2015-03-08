@@ -19,14 +19,14 @@ $apiContext->setConfig(
 2. Save and run `php -f second.php`. This will execute the same code as we saw earlier, with similar output. So, what changed ? Go to your project directory, and you will notice a new file `PayPal.log` has been created. It should look something like this:
 
     ```log
-[10-01-2015 10:35:52] PayPal\Core\PPHttpConnection: INFO: POST https://api.sandbox.paypal.com/v1/vault/credit-card
-[10-01-2015 10:35:52] PayPal\Core\PPHttpConnection: FINE: Content-Type: application/json
-[10-01-2015 10:35:52] PayPal\Core\PPHttpConnection: FINE: User-Agent: PayPalSDK/PayPal-PHP-SDK 0.16.1 (lang=PHP;v=5.5.14;bit=64;os=Darwin_14.0.0;machine=x86_64;openssl=0.9.8r;curl=7.28.1)
-[10-01-2015 10:35:52] PayPal\Core\PPHttpConnection: FINE: Authorization: Bearer xyz123123....
-[10-01-2015 10:35:52] PayPal\Core\PPHttpConnection: FINE: PayPal-Request-Id: xxxxxxxxx
-[10-01-2015 10:35:52] PayPal\Core\PPHttpConnection: FINE: Payload : {"type":"visa","number":"4417119669820331","expire_month":"11","expire_year":"2019","cvv2":"012","first_name":"Joe","last_name":"Shopper"}
+[10-01-2015 10:35:52] PayPal\Core\PayPalHttpConnection: INFO: POST https://api.sandbox.paypal.com/v1/vault/credit-card
+[10-01-2015 10:35:52] PayPal\Core\PayPalHttpConnection: FINE: Content-Type: application/json
+[10-01-2015 10:35:52] PayPal\Core\PayPalHttpConnection: FINE: User-Agent: PayPalSDK/PayPal-PHP-SDK 0.16.1 (lang=PHP;v=5.5.14;bit=64;os=Darwin_14.0.0;machine=x86_64;openssl=0.9.8r;curl=7.28.1)
+[10-01-2015 10:35:52] PayPal\Core\PayPalHttpConnection: FINE: Authorization: Bearer xyz123123....
+[10-01-2015 10:35:52] PayPal\Core\PayPalHttpConnection: FINE: PayPal-Request-Id: xxxxxxxxx
+[10-01-2015 10:35:52] PayPal\Core\PayPalHttpConnection: FINE: Payload : {"type":"visa","number":"4417119669820331","expire_month":"11","expire_year":"2019","cvv2":"012","first_name":"Joe","last_name":"Shopper"}
 
-[10-01-2015 10:35:52] PayPal\Core\PPHttpConnection: FINE: Response : {"id":"CARD-11Y42351896982736KSYZWOA","state":"ok","type":"visa","number":"xxxxxxxxxxxx0331","expire_month":"11","expire_year":"2019","first_name":"Joe","last_name":"Shopper","valid_until":"2018-01-09T00:00:00Z","create_time":"2015-01-10T21:35:52Z","update_time":"2015-01-10T21:35:52Z","links":[{"href":"https://api.sandbox.paypal.com/v1/vault/credit-card/CARD-11Y42351896982736KSYZWOA","rel":"self","method":"GET"},{"href":"https://api.sandbox.paypal.com/v1/vault/credit-card/CARD-11Y42351896982736KSYZWOA","rel":"delete","method":"DELETE"},{"href":"https://api.sandbox.paypal.com/v1/vault/credit-card/CARD-11Y42351896982736KSYZWOA","rel":"patch","method":"PATCH"}]}
+[10-01-2015 10:35:52] PayPal\Core\PayPalHttpConnection: FINE: Response : {"id":"CARD-11Y42351896982736KSYZWOA","state":"ok","type":"visa","number":"xxxxxxxxxxxx0331","expire_month":"11","expire_year":"2019","first_name":"Joe","last_name":"Shopper","valid_until":"2018-01-09T00:00:00Z","create_time":"2015-01-10T21:35:52Z","update_time":"2015-01-10T21:35:52Z","links":[{"href":"https://api.sandbox.paypal.com/v1/vault/credit-card/CARD-11Y42351896982736KSYZWOA","rel":"self","method":"GET"},{"href":"https://api.sandbox.paypal.com/v1/vault/credit-card/CARD-11Y42351896982736KSYZWOA","rel":"delete","method":"DELETE"},{"href":"https://api.sandbox.paypal.com/v1/vault/credit-card/CARD-11Y42351896982736KSYZWOA","rel":"patch","method":"PATCH"}]}
     ```
 
 Basically, what we did was told SDK to `enable` Logging, and write logs with `FINE` to `PayPal.log`. You can change those settings, and achieve desired result. 
