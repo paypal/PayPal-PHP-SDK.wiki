@@ -15,10 +15,10 @@ require __DIR__  . '/PayPal-PHP-SDK/autoload.php';
     ```php
 // After Step 1
 $apiContext = new \PayPal\Rest\ApiContext(
-    new \PayPal\Auth\OAuthTokenCredential(
-        'AYSq3RDGsmBLJE-otTkBtM-jBRd1TCQwFf9RGfwddNXWz0uFU9ztymylOhRS',     // ClientID
-        'EGnHDxD_qRPdaLdZz8iCr8N7_MzF-YHPTkjs6NKYQvQSBngp4PTTVWkPZRbL'      // ClientSecret
-    )
+        new \PayPal\Auth\OAuthTokenCredential(
+            'AYSq3RDGsmBLJE-otTkBtM-jBRd1TCQwFf9RGfwddNXWz0uFU9ztymylOhRS',     // ClientID
+            'EGnHDxD_qRPdaLdZz8iCr8N7_MzF-YHPTkjs6NKYQvQSBngp4PTTVWkPZRbL'      // ClientSecret
+        )
 );
 ```
 
@@ -27,23 +27,23 @@ $apiContext = new \PayPal\Rest\ApiContext(
 // After Step 2
 $creditCard = new \PayPal\Api\CreditCard();
 $creditCard->setType("visa")
-    ->setNumber("4417119669820331")
-    ->setExpireMonth("11")
-    ->setExpireYear("2019")
-    ->setCvv2("012")
-    ->setFirstName("Joe")
-    ->setLastName("Shopper");
+        ->setNumber("4417119669820331")
+        ->setExpireMonth("11")
+        ->setExpireYear("2019")
+        ->setCvv2("012")
+        ->setFirstName("Joe")
+        ->setLastName("Shopper");
 ```
 
 4. Make a Create Call and Print the Card
     ```php
 // After Step 3
 try {
-    $creditCard->create($apiContext);
-    echo $creditCard;
+        $creditCard->create($apiContext);
+        echo $creditCard;
 }
 catch (\PayPal\Exception\PayPalConnectionException $ex) {
-    echo $ex;
+        echo $ex;
 }
 
     ```
