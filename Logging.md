@@ -13,7 +13,7 @@ Recently, we have introduced `DEBUG` level in Logging. We also deprecated `FINE`
 * `log.FileName`
     * When using a relative path, the log file is created relative to the .php file that is the entry point for this request. You can also provide an absolute path here
 
-* `log.logLevel`
+* `log.LogLevel`
     * Logging level options are based on mode on which SDK is running. Please refer to Logging Levels section of this page to determine. Logging is most verbose in the `DEBUG` level and decreases as you proceed towards `ERROR`. `WARN` or `ERROR` would be a recommended option for live environments.
 
 ## Logging Levels
