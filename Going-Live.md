@@ -5,7 +5,15 @@ In order to point your application to live payments to PayPal API endpoints, you
 
 [[/images/live-credentials.png]]
 ## 2. Set your configurations
-  * If using [sdk_config.ini](https://github.com/paypal/PayPal-PHP-SDK/wiki/File-based-Configurations), add `mode = sandbox` as shown in the [sample here](https://gist.github.com/jaypatel512/0af613871ea499985022#file-sdk_config-ini-L20).
+  * If using [sdk_config.ini](https://github.com/paypal/PayPal-PHP-SDK/wiki/File-based-Configurations), add `mode = live` in the `[Service]` section (a complete example can be found [here](https://gist.github.com/jaypatel512/0af613871ea499985022#file-sdk_config-ini-L20)):
+````ini
+...
+;Service Configuration
+[Service]
+; can be set to sandbox / live
+mode = live
+...
+````
   * If using [code based configurations](https://github.com/paypal/PayPal-PHP-SDK/wiki/Adding-Configurations), add `mode` as follows:
 ```php
 $apiContext->setConfig(
