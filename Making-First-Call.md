@@ -43,7 +43,9 @@ try {
         echo $creditCard;
 }
 catch (\PayPal\Exception\PayPalConnectionException $ex) {
-        echo $ex;
+        // This will print the detailed information on the exception. 
+        //REALLY HELPFUL FOR DEBUGGING
+        echo $ex->getData();
 }
 
     ```
