@@ -10,10 +10,10 @@ Currently, Paypal PHP Rest API SDK is available at [https://packagist.org](https
 mkdir project
 cd project
     ```
-3. Execute `composer require "paypal/rest-api-sdk-php":* ` on command line. Replace composer with composer.phar if required. It should show something like this:
+3. Execute `composer require "paypal/rest-api-sdk-php:*" ` on command line. Replace composer with composer.phar if required. It should show something like this:
 
     ```sh
-> composer require "paypal/rest-api-sdk-php":*
+> composer require "paypal/rest-api-sdk-php:*"
 
 ./composer.json has been created
 Loading composer repositories with package information
