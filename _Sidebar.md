@@ -24,6 +24,7 @@
 
 **Extras**
 
+* [[ Exception Handling | exception 'PayPal\Exception\PayPalConnectionException' with message 'Got Http response code 400 when accessing ]]
 * [[ Contributing to SDK | Contributing ]]
 
 **External Links**
