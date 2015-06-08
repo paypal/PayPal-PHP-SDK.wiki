@@ -24,6 +24,7 @@
 
 **Extras**
 
+* [[ Webhook Validation | Webhook-Validation ]]
 * [[ Return Type Exception | class should have a proper return type ]]
 * [[ Exception Handling | exception 'PayPal\Exception\PayPalConnectionException' with message 'Got Http response code 400 when accessing ]]
 * [[ Contributing to SDK | Contributing ]]
