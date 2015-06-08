@@ -1,9 +1,8 @@
-### Webhook Validation
-
 If you wish to integrate paypal webhooks in your website, one part of the setup is to receive webhooks. Creating webhook is not covered here, and could be followed from instruction [here](http://paypal.github.io/PayPal-PHP-SDK/sample/#notifications).
 
 #### NOTE
 > PHP SDK **WONT** work with webhook simulator, as it is using alternative method to retreive data.
+
 > PHP Currently does not support certificate chain validation, that is necessary to validate webhook directly, from received data. To resolve that, we need to use alternative, which includes making a GET call to obtain the data directly from PayPal.
 
 #### Steps
