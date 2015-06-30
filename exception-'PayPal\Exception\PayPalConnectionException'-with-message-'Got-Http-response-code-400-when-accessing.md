@@ -18,7 +18,8 @@ PayPal returns detailed data on every exception (except 500 INTERNAL_SERVER_ERRO
 try {
     $payment->create($apiContext);
 } catch (PayPal\Exception\PayPalConnectionException $ex) {
-    echo $ex->getData();
+    echo $ex->getCode(); // Prints the Error Code
+    echo $ex->getData(); // Prints the detailed error message 
     die($ex);
 } catch (Exception $ex) {
     die($ex);
