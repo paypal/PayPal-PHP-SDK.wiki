@@ -5,6 +5,8 @@ You can [view sample source codes here](http://paypal.github.io/PayPal-PHP-SDK/s
 
 ## Instructions
 
+[[/images/sample_web.gif]]
+
 If you are running PHP 5.4 or greater, PHP provides a [[ built-in support | http://php.net/manual/en/features.commandline.webserver.php]] for hosting PHP sites.
 
 Note: The root directory for composer based download would be `vendor` and for direct download it would be `PayPal-PHP-SDK`. Please update the commands accordingly.
@@ -20,8 +22,6 @@ Note: The root directory for composer based download would be `vendor` and for d
     Press Ctrl-C to quit.
     ```
 3. Open http://localhost:5000/ in your web browser.
-4. You should see a sample dashboard page as shown below:
-[[/images/sample_web.gif]]
 
 #### Configuration (Optional)
 
