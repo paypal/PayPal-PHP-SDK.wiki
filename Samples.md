@@ -19,7 +19,7 @@ Note: The root directory for composer based download would be `vendor` and for d
     Document root is /Users/japatel/Desktop/project/PayPal-PHP-SDK/paypal/rest-api-sdk-php/sample
     Press Ctrl-C to quit.
     ```
-3. Open http://localhost:5000/ in your web browser, and you should be able to see the sample dashboard.
+3. Open http://localhost:5000/ in your web browser.
 4. You should see a sample dashboard page as shown below:
 [[/images/sample_web.gif]]
 
