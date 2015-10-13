@@ -13,7 +13,7 @@ cd project
 3. Execute `composer require "paypal/rest-api-sdk-php:*" ` on command line. Replace composer with composer.phar if required. It should show something like this:
 
     ```sh
-> php composer.phar require “paypal/rest-api-sdk-php”:*
+> composer require "paypal/rest-api-sdk-php:*"
 
 ./composer.json has been created
 Loading composer repositories with package information
