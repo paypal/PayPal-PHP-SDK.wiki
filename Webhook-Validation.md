@@ -24,11 +24,23 @@ $bodyReceived = file_get_contents('php://input');
 try {
     /** @var \PayPal\Api\WebhookEvent $output */
     $output = \PayPal\Api\WebhookEvent::validateAndGetReceivedEvent($bodyReceived, $apiContext);
+
+    // $output would be of type WebhookEvent
+    echo $output->toJSON();
+} catch (\InvalidArgumentException $ex) {
+    // This catch is based on the bug fix required for proper validation for PHP. Please read the note below for more details.
+    // If you receive an InvalidArgumentException, please return back with HTTP 503, to resend the webhooks. Returning HTTP Status code [is shown here](http://php.net/manual/en/function.http-response-code.php). However, for most application, the below code should work just fine.
+    http_response_code(503);
 } catch (Exception $ex) {
     echo $ex->getMessage();
     exit(1);
 }
 
-// $output would be of type WebhookEvent
-echo $output->toJSON();
 ```
+
+#### NOTE
+- Because of the secondary approach PHP SDK uses to validate webhooks, currently, it throws back InvalidArgumentException with message `Webhook Event Id provided in the data is incorrect. This could happen if anyone other than PayPal is faking the incoming webhook data.`\InvalidArgumentException
+
+- This requires developers to ask webhook request sent from paypal to resend it at later time. This can be achieved by returning HTTP 503 Status code. [More information on HTTP 503](http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html)
+
+- The above code shows the method used to achieve that. If for some reason, your application framework does not allow for direct settings to HTTP responses, please implement it in the way the application framework understands.
