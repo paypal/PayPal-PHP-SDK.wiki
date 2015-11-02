@@ -19,7 +19,6 @@
 
 * [[ Logging ]]
 * [[ Caching ]]
-* [[ Validation ]]
 * [[ Curl Options ]]
 
 **Extras**
