@@ -12,9 +12,8 @@ Our [PayPal-PHP-SDK Page](http://paypal.github.io/PayPal-PHP-SDK/) includes all 
 - [[ Installing the SDK | Installation ]]
 
 ## Latest Updates
-- Webhook Validation is here: [Read More](https://github.com/paypal/PayPal-PHP-SDK/wiki/Webhook-Validation)
+- **The [PCIv3.1 DSS (PDF)](https://www.pcisecuritystandards.org/documents/PCI_DSS_v3-1.pdf) mandates (p.46) that TLSv1.0 be retired from service by June 30, 2016. All organizations that handle credit card information are required to comply with this standard. As part of this obligation, PayPal is updating it's services to require TLSv1.2 for all HTTPS connections. [Click here](https://github.paypal.com/SDK-R/tls-update) for more information**
 - Now we have a [Github Page](http://paypal.github.io/PayPal-PHP-SDK/), that helps you find all helpful resources building applications using PayPal-PHP-SDK.
-- Introduced `DEBUG` level to logging. Deprecated `FINE`. Ability to restrict `DEBUG` level on `live` mode. [Read More](https://github.com/paypal/PayPal-PHP-SDK/wiki/Logging).
 
 ##Quick Links  
 * [[ Going Live ]]
