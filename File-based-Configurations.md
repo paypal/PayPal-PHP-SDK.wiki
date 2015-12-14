@@ -38,7 +38,7 @@ $creditCard->setType("visa")
     ```php
 // After Step 3
 try {
-    $creditCard->create();
+    $creditCard->create($apiContext);
     echo $creditCard;
 }
 catch (\PayPal\Exception\PayPalConnectionException $ex) {
