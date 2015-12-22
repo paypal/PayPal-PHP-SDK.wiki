@@ -7,8 +7,9 @@ First, Create file `first.php` in our project root location. You could alternati
 1. Autoload the SDK Package. This will include all the files and classes to your autoloader. Please note, If your downloaded our SDK using composer, replace `PayPal-PHP-SDK` with `vendor`. This applies for all sample code in our SDK.
 
     ```php
+<?php
 // 1. Autoload the SDK Package. This will include all the files and classes to your autoloader
-require __DIR__  . '/PayPal-PHP-SDK/autoload.php';
+require __DIR__  . '/vendor/autoload.php';
 ```
 
 2. Provide the ClientId and Secret. Optionally, Replace the given one with [[your app clientId, and Secret | https://developer.paypal.com/webapps/developer/applications/myapps]]
