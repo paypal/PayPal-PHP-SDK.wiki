@@ -38,7 +38,8 @@ $creditCard->setType("visa")
     ```php
 // After Step 3
 try {
-    $creditCard->create($apiContext);
+    //ApiContext is not required anymore as it get loaded from file
+    $creditCard->create();
     echo $creditCard;
 }
 catch (\PayPal\Exception\PayPalConnectionException $ex) {
