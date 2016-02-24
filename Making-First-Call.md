@@ -12,7 +12,7 @@ First, Create file `first.php` in our project root location. You could alternati
 // Used for composer based installation
 require __DIR__  . '/vendor/autoload.php';
 // Use below for direct download installation
-// require __DIR__  . '/vendor/autoload.php';
+// require __DIR__  . '/PayPal-PHP-SDK/autoload.php';
 ```
 
 2. Provide the ClientId and Secret. Optionally, Replace the given one with [[your app clientId, and Secret | https://developer.paypal.com/webapps/developer/applications/myapps]]
