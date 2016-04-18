@@ -1,4 +1,4 @@
-Since, v1.7.0, PayPal PHP SDK supports custom logger injection. This allows developers to extend their own logging implementation to PHP SDK. 
+Since, [v1.7.0](https://github.com/paypal/PayPal-PHP-SDK/releases/tag/v1.7.0), PayPal PHP SDK supports custom logger injection. This allows developers to extend their own logging implementation to PHP SDK. 
 
 ### Steps to Implement custom logger
 
