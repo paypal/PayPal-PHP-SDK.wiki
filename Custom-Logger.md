@@ -1,3 +1,5 @@
+Since, v1.7.0, PayPal PHP SDK supports custom logger injection. This allows developers to extend their own logging implementation to PHP SDK. 
+
 ### Steps to Implement custom logger
 
 - Create a class implementing [PayPalLogFactory](https://github.com/paypal/PayPal-PHP-SDK/blob/master/lib/PayPal/Log/PayPalLogFactory.php). Look at [PayPalDefaultLogFactory](https://github.com/paypal/PayPal-PHP-SDK/blob/master/lib/PayPal/Log/PayPalDefaultLogFactory.php) for reference. Here is an example CustomLogFactory using Monolog Logger:
