@@ -15,7 +15,7 @@ require __DIR__  . '/vendor/autoload.php';
 // require __DIR__  . '/PayPal-PHP-SDK/autoload.php';
 ```
 
-2. Provide the ClientId and Secret. Optionally, Replace the given one with [[your app clientId, and Secret | https://developer.paypal.com/webapps/developer/applications/myapps]]
+2. Provide the ClientId and Secret. Optionally, Replace the given one with [[your app clientId, and Secret | https://developer.paypal.com/developer/applications/]]
     ```php
 // After Step 1
 $apiContext = new \PayPal\Rest\ApiContext(
