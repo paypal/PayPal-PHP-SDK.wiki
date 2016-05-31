@@ -1,5 +1,7 @@
 Logging allows developers to track activities happening inside the code. You could enable logging for PayPal SDK. The instructions to enable logging, or any other configuration is described in [[ Adding Configuration Tutorial | Adding-Configurations]]
 
+> NOTE: If you are looking for steps to inject your own logger object, please take a look at [[Custom Logger]].
+
 Recently, we have introduced `DEBUG` level in Logging. We also deprecated `FINE` level. Also, Logging modes will depend on `mode`, which represents if the call will be made to sandbox or live. Here are the options:
 
 ## WARNING
