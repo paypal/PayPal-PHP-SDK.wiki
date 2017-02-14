@@ -37,7 +37,7 @@ There are two other ways you could run your samples, as shown below:
 
     * You could host the entire project in your local web server, by using tools like [MAMP](http://www.mamp.info/en/) or [XAMPP](https://www.apachefriends.org/index.html).
     * Once done, you could easily open the samples by opening the matching URL. For e.g.:
-`http://localhost/PayPal-PHP-SDK/paypal/rest-api-sdk-php/sample/index.html`
+`http://localhost/PayPal-PHP-SDK/paypal/rest-api-sdk-php/sample/index.php`
 
 * #### Alternatives: Running on console
     > Please note that there are few samples that requires you to have a working local server, to receive redirects when user accepts/denies PayPal Web flow
