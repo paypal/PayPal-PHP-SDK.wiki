@@ -12,9 +12,7 @@ First, create a file called `third.php` in your project root directory. You coul
 // 1. Autoload the SDK Package. This will include all the files and classes to your autoloader
 require __DIR__  . '/PayPal-PHP-SDK/autoload.php';
 ```
-2. Now, instead of creating an instance of $apiContext we did while [creating first call](Making-First-Call), we will define a constant `PP_CONFIG_PATH` pointing to the directory where we will create `sdk_config.ini`. Replace __DIR__ with another location as desired.
-
-The `sdk_config.ini` file should not be publicly accessible, so it is advised to put the file in a non-public directory (e.g. not web accessible and not accessible by other non-permitted users on the system).
+2. Now, instead of creating an instance of $apiContext we did while [creating first call](Making-First-Call), we will define a constant `PP_CONFIG_PATH` pointing to the directory where we will create `sdk_config.ini`. Replace __DIR__ with another location as desired. The `sdk_config.ini` file should not be publicly accessible, so it is advised to put the file in a non-public directory (e.g. not web accessible and not accessible by other non-permitted users on the system).
 
     ```php
 // 2. Define PP_CONFIG_PATH directory
