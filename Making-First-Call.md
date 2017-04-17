@@ -6,7 +6,7 @@ First, Create file `first.php` in our project root location. You could alternati
 
 1. Autoload the SDK Package. This will include all the files and classes to your autoloader. Please note, If your downloaded our SDK using composer, replace `PayPal-PHP-SDK` with `vendor`. This applies for all sample code in our SDK.
 
-    ```php
+```php
 <?php
 // 1. Autoload the SDK Package. This will include all the files and classes to your autoloader
 // Used for composer based installation
@@ -16,7 +16,8 @@ require __DIR__  . '/vendor/autoload.php';
 ```
 
 2. Provide the ClientId and Secret. Optionally, Replace the given one with [[your app clientId, and Secret | https://developer.paypal.com/developer/applications/]]
-    ```php
+
+```php
 // After Step 1
 $apiContext = new \PayPal\Rest\ApiContext(
         new \PayPal\Auth\OAuthTokenCredential(
@@ -27,7 +28,8 @@ $apiContext = new \PayPal\Rest\ApiContext(
 ```
 
 3. Lets try to save a credit card to Vault using Vault API mentioned [[ here | https://developer.paypal.com/webapps/developer/docs/api/#store-a-credit-card ]]
-    ```php
+
+```php
 // After Step 2
 $creditCard = new \PayPal\Api\CreditCard();
 $creditCard->setType("visa")
@@ -40,7 +42,8 @@ $creditCard->setType("visa")
 ```
 
 4. Make a Create Call and Print the Card
-    ```php
+
+```php
 // After Step 3
 try {
         $creditCard->create($apiContext);
@@ -52,10 +55,11 @@ catch (\PayPal\Exception\PayPalConnectionException $ex) {
         echo $ex->getData();
 }
 
-    ```
+```
 
 5. Run `php -f first.php` from command line. This will successfully create a credit card in your vault. The output would look similar to this:
-    ```sh
+
+```sh
 > php -f first.php
 {
     "type": "visa",
@@ -88,7 +92,7 @@ catch (\PayPal\Exception\PayPalConnectionException $ex) {
         }
     ]
 }
-    ```
+```
 
 ##### NOTE
 
