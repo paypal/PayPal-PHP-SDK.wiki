@@ -44,12 +44,14 @@ There are two other ways you could run your samples, as shown below:
 
     * To run samples itself on console, you need to open command prompt, and direct to samples directory.
     * Execute the sample php script by using `php -f` command as shown below:
-    ```bat
-php -f payments/CreatePaymentUsingSavedCard.php
-    ```
 
-    * The result would be as shown below:
-    [[/images/sample_console.png]]
+```bat
+php -f payments/CreatePaymentUsingSavedCard.php
+```
+
+* The result would be as shown below:
+
+[[/images/sample_console.png]]
 
 #### More Help
 
