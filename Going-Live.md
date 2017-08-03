@@ -1,7 +1,7 @@
 In order to point your application to live payments to PayPal API endpoints, you need to follow two steps:
 
 ## 1. Get the live credentials
- Enabled Live Credentials for the appropriate service, by completing the process on your [developer dashboard -> Your App](https://developer.paypal.com/webapps/developer/applications/myapps) as shown below.
+ Enabled Live Credentials for the appropriate service, by completing the process on your [developer dashboard -> Your App](https://developer.paypal.com/developer/applications/) as shown below.
 
 [[/images/live-credentials.png]]
 ## 2. Set your configurations
