@@ -55,7 +55,7 @@ php -f payments/CreatePaymentUsingSavedCard.php
 
 #### More Help
 
-If you are looking for a full fledged application that uses the new RESTful APIs, check out the Pizza store sample app at https://github.com/paypal/rest-api-sample-app-php
+If you are looking for a full fledged application that uses the new RESTful APIs, check out the Pizza store sample app at https://github.com/paypal/PayPal-PHP-SDK/tree/master/sample
 
 ## Next Step
 
