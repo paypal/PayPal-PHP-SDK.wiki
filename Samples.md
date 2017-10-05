@@ -1,4 +1,6 @@
-This sample project is a simple web app that you can explore to understand what each PayPal APIs can do for you. Irrespective of how you [[installed your SDK | Installation ]], you should be able to get the samples running by following the instructions below:
+This sample project is a simple web app that you can explore to understand what each PayPal APIs can do for you. 
+
+You must clone the GitHub repository to get a copy of the samples. The samples are not included with an installation via Composer or the GitHub release downloads to help prevent the samples from being included in a deployed application.
 
 ## Viewing Sample Code
 You can [view sample source codes here](http://paypal.github.io/PayPal-PHP-SDK/sample/). However, we recommend you run samples locally to get a better idea.
@@ -9,7 +11,7 @@ You can [view sample source codes here](http://paypal.github.io/PayPal-PHP-SDK/s
 
 If you are running PHP 5.4 or greater, PHP provides a [[ built-in support | http://php.net/manual/en/features.commandline.webserver.php]] for hosting PHP sites.
 
-Note: The root directory for composer based download would be `vendor` and for direct download it would be `PayPal-PHP-SDK`. Please update the commands accordingly.
+Note: The root directory for Composer based download would be `vendor` and for direct download it would be `PayPal-PHP-SDK`. Please update the commands accordingly.
 
 1. Run `php -f PayPal-PHP-SDK/paypal/rest-api-sdk-php/sample/index.php` from your project root directory.
 2. This would host a PHP server at `localhost:5000`. The output should look something like this:
