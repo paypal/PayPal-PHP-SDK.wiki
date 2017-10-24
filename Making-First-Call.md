@@ -42,7 +42,6 @@ $transaction = new \PayPal\Api\Transaction();
 $transaction->setAmount($amount);
 
 $redirectUrls = new \PayPal\Api\RedirectUrls();
-// Make sure that the return url domain matches your whitelisted domain in developer dashboard.
 $redirectUrls->setReturnUrl("https://example.com/your_redirect_url.html")
     ->setCancelUrl("https://example.com/your_cancel_url.html");
 
