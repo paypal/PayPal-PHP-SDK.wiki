@@ -22,68 +22,91 @@ First, create a file called `third.php` in your project root directory. You coul
     }
     ```
 
-3. We will repeat [ step 3 and 4 ](Making-First-Call#instructions) as before to create a credit card object and make create call.
+3. We will repeat [ step 3 and 4 ](Making-First-Call#instructions) as before to create a payment object and make create call.
     ```php
     // After Step 2
-    $creditCard = new \PayPal\Api\CreditCard();
-    $creditCard->setType("visa")
-        ->setNumber("4417119669820331")
-        ->setExpireMonth("11")
-        ->setExpireYear("2019")
-        ->setCvv2("012")
-        ->setFirstName("Joe")
-        ->setLastName("Shopper");
+    $payer = new \PayPal\Api\Payer();
+    $payer->setPaymentMethod('paypal');
+    
+    $amount = new \PayPal\Api\Amount();
+    $amount->setTotal('1.00');
+    $amount->setCurrency('USD');
+
+    $transaction = new \PayPal\Api\Transaction();
+    $transaction->setAmount($amount);
+
+    $redirectUrls = new \PayPal\Api\RedirectUrls();
+    $redirectUrls->setReturnUrl("https://example.com/your_redirect_url.html")
+        ->setCancelUrl("https://example.com/your_cancel_url.html");
+
+    $payment->setIntent('sale')
+        ->setPayer($payer)
+        ->setTransactions(array($transaction))
+        ->setRedirectUrls($redirectUrls);
     ```
 
 4. Make a Create Call and Print the Card
     ```php
     // After Step 3
     try {
-        //ApiContext is not required anymore as it get loaded from file
-        $creditCard->create();
-        echo $creditCard;
+        $payment->create();
+        echo $payment;
+
+        echo "\n\nRedirect user to approval_url: " . $payment->getApprovalLink() . "\n";
     }
     catch (\PayPal\Exception\PayPalConnectionException $ex) {
-        echo $ex;
+        // This will print the detailed information on the exception.
+        //REALLY HELPFUL FOR DEBUGGING
+        echo $ex->getData();
     }
     ```
 
 5. Just before executing the script, we need to create [`sdk_config.ini`](https://gist.github.com/jaypatel512/0af613871ea499985022). Please [download the file](https://gist.github.com/jaypatel512/0af613871ea499985022) in your project root directory.
 
-6. Run `php -f third.php` from command line. This will successfully create a credit card in your vault. The output would look similar to this:
+6. Run `php -f third.php` from command line. This will successfully create a payment resource. The output would look similar to this:
     ```sh
     > php -f third.php
     {
-        "type": "visa",
-        "number": "xxxxxxxxxxxx0331",
-        "expire_month": "11",
-        "expire_year": "2019",
-        "cvv2": "012",
-        "first_name": "Joe",
-        "last_name": "Shopper",
-        "id": "CARD-53D88620CF909614MKSYZJ5Q",
-        "state": "ok",
-        "valid_until": "2018-01-09T00:00:00Z",
-        "create_time": "2015-01-10T21:09:10Z",
-        "update_time": "2015-01-10T21:09:10Z",
+        "intent": "sale",
+        "payer": {
+            "payment_method": "paypal"
+        },
+        "transactions": [
+            {
+                "amount": {
+                    "total": "1.00",
+                    "currency": "USD"
+                },
+                "related_resources": []
+            }
+        ],
+        "redirect_urls": {
+            "return_url": "https://example.com/your_redirect_url.html",
+            "cancel_url": "https://example.com/your_cancel_url.html"
+        },
+        "id": "PAY-3MC96102SY030652JLHXXPMA",
+        "state": "created",
+        "create_time": "2017-10-24T17:26:07Z",
         "links": [
             {
-                "href": "https://api.sandbox.paypal.com/v1/vault/credit-card/CARD-53D88620CF909614MKSYZJ5Q",
+                "href": "https://api.sandbox.paypal.com/v1/payments/payment/PAY-3MC96102SY030652JLHXXPMA",
                 "rel": "self",
                 "method": "GET"
             },
             {
-                "href": "https://api.sandbox.paypal.com/v1/vault/credit-card/CARD-53D88620CF909614MKSYZJ5Q",
-                "rel": "delete",
-                "method": "DELETE"
+                "href": "https://www.sandbox.paypal.com/cgi-bin/webscr?cmd=_express-checkout&token=EC-1NT485541R0509947",
+                "rel": "approval_url",
+                "method": "REDIRECT"
             },
             {
-                "href": "https://api.sandbox.paypal.com/v1/vault/credit-card/CARD-53D88620CF909614MKSYZJ5Q",
-                "rel": "patch",
-                "method": "PATCH"
+                "href": "https://api.sandbox.paypal.com/v1/payments/payment/PAY-3MC96102SY030652JLHXXPMA/execute",
+                "rel": "execute",
+                "method": "POST"
             }
         ]
     }
+    
+    Redirect user to approval_url: https://www.sandbox.paypal.com/cgi-bin/webscr?cmd=_express-checkout&token=EC-1NT485541R0509947
     ```
 
 Basically, we substituted apiContext object, with `sdk_config.ini`. This allows you to provide your configurations by file based .ini file. The most important benefit to this is it eliminates the need to create an apiContext object, and pass it on for each call.
