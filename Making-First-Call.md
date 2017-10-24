@@ -1,4 +1,4 @@
-Once you have completed the [[Installation]], we could make the first call. To write an app that uses the SDK, we will create our first PHP script that will store a Credit Card in our Vault.
+Once you have completed the [[Installation]], we could make the first call. To write an app that uses the SDK, we will create our first PHP script that will create a PayPal Payment resource.
 
 ## Instructions
 
@@ -27,72 +27,98 @@ $apiContext = new \PayPal\Rest\ApiContext(
 );
 ```
 
-3. Lets try to save a credit card to Vault using Vault API mentioned [[ here | https://developer.paypal.com/webapps/developer/docs/api/#store-a-credit-card ]]
+3. Lets try to create a new Payment as mentioned [[ here | https://developer.paypal.com/docs/api/payments/#payment_create ]]
 
 ```php
 // After Step 2
-$creditCard = new \PayPal\Api\CreditCard();
-$creditCard->setType("visa")
-        ->setNumber("4417119669820331")
-        ->setExpireMonth("11")
-        ->setExpireYear("2019")
-        ->setCvv2("012")
-        ->setFirstName("Joe")
-        ->setLastName("Shopper");
+$payer = new \PayPal\Api\Payer();
+$payer->setPaymentMethod('paypal');
+
+$amount = new \PayPal\Api\Amount();
+$amount->setTotal('1.00');
+$amount->setCurrency('USD');
+
+$transaction = new \PayPal\Api\Transaction();
+$transaction->setAmount($amount);
+
+$redirectUrls = new \PayPal\Api\RedirectUrls();
+// Make sure that the return url domain matches your whitelisted domain in developer dashboard.
+$redirectUrls->setReturnUrl("https://example.com/your_redirect_url.html")
+    ->setCancelUrl("https://example.com/your_cancel_url.html");
+
+$payment = new \PayPal\Api\Payment();
+$payment->setIntent('sale')
+    ->setPayer($payer)
+    ->setTransactions(array($transaction))
+    ->setRedirectUrls($redirectUrls);
+
 ```
 
-4. Make a Create Call and Print the Card
+4. Make a Create Call
 
 ```php
 // After Step 3
 try {
-        $creditCard->create($apiContext);
-        echo $creditCard;
+    $payment->create($apiContext);
+    echo $payment;
+
+    echo "\n\nRedirect user to approval_url: " . $payment->getApprovalLink() . "\n";
 }
 catch (\PayPal\Exception\PayPalConnectionException $ex) {
-        // This will print the detailed information on the exception. 
-        //REALLY HELPFUL FOR DEBUGGING
-        echo $ex->getData();
+    // This will print the detailed information on the exception.
+    //REALLY HELPFUL FOR DEBUGGING
+    echo $ex->getData();
 }
 
 ```
 
-5. Run `php -f first.php` from command line. This will successfully create a credit card in your vault. The output would look similar to this:
+5. Run `php -f first.php` from command line. This will successfully create a payment resource. The output would look similar to this:
 
 ```sh
 > php -f first.php
 {
-    "type": "visa",
-    "number": "xxxxxxxxxxxx0331",
-    "expire_month": "11",
-    "expire_year": "2019",
-    "cvv2": "012",
-    "first_name": "Joe",
-    "last_name": "Shopper",
-    "id": "CARD-53D88620CF909614MKSYZJ5Q",
-    "state": "ok",
-    "valid_until": "2018-01-09T00:00:00Z",
-    "create_time": "2015-01-10T21:09:10Z",
-    "update_time": "2015-01-10T21:09:10Z",
+    "intent": "sale",
+    "payer": {
+        "payment_method": "paypal"
+    },
+    "transactions": [
+        {
+            "amount": {
+                "total": "1.00",
+                "currency": "USD"
+            },
+            "related_resources": []
+        }
+    ],
+    "redirect_urls": {
+        "return_url": "https://example.com/your_redirect_url.html",
+        "cancel_url": "https://example.com/your_cancel_url.html"
+    },
+    "id": "PAY-3MC96102SY030652JLHXXPMA",
+    "state": "created",
+    "create_time": "2017-10-24T17:26:07Z",
     "links": [
         {
-            "href": "https://api.sandbox.paypal.com/v1/vault/credit-card/CARD-53D88620CF909614MKSYZJ5Q",
+            "href": "https://api.sandbox.paypal.com/v1/payments/payment/PAY-3MC96102SY030652JLHXXPMA",
             "rel": "self",
             "method": "GET"
         },
         {
-            "href": "https://api.sandbox.paypal.com/v1/vault/credit-card/CARD-53D88620CF909614MKSYZJ5Q",
-            "rel": "delete",
-            "method": "DELETE"
+            "href": "https://www.sandbox.paypal.com/cgi-bin/webscr?cmd=_express-checkout&token=EC-1NT485541R0509947",
+            "rel": "approval_url",
+            "method": "REDIRECT"
         },
         {
-            "href": "https://api.sandbox.paypal.com/v1/vault/credit-card/CARD-53D88620CF909614MKSYZJ5Q",
-            "rel": "patch",
-            "method": "PATCH"
+            "href": "https://api.sandbox.paypal.com/v1/payments/payment/PAY-3MC96102SY030652JLHXXPMA/execute",
+            "rel": "execute",
+            "method": "POST"
         }
     ]
 }
+Redirect user to approval_url: https://www.sandbox.paypal.com/cgi-bin/webscr?cmd=_express-checkout&token=EC-1NT485541R0509947
 ```
+
+6. That's it. Follow the steps in our [developer docs](https://developer.paypal.com/docs/integration/direct/payments/paypal-payments/) to get approval from user, and execute a sale on above payment object.
 
 ##### NOTE
 
