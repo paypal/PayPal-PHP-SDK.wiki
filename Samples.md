@@ -49,12 +49,58 @@ There are two other ways you could run your samples, as shown below:
     * Execute the sample php script by using `php -f` command as shown below:
 
 ```bat
-php -f payments/CreatePaymentUsingSavedCard.php
+php -f invoice/GetInvoice.php
 ```
 
 * The result would be as shown below:
+```log
+ php -f invoice/GetInvoice.php 
 
-[[/images/sample_console.png]]
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+(1) CREATE INVOICE
+-------------------------------------------------------------
+
+Object with ID: INV2-VBPT-L6S7-N676-HQ4M 
+-------------------------------------------------------------
+	REQUEST:
+{
+    "merchant_info": {
+        ...
+    "logo_url": "https://www.paypalobjects.com/webstatic/i/logo/rebrand/ppcom.svg"
+}
+
+	RESPONSE:
+{
+    "merchant_info": {
+        ...
+    "allow_tip": false,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://api.sandbox.paypal.com/v1/invoicing/invoices/INV2-VBPT-L6S7-N676-HQ4M",
+            "method": "GET"
+        }...
+    ]
+}
+-------------------------------------------------------------
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+(2) GET INVOICE
+-------------------------------------------------------------
+
+Object with ID: INV2-VBPT-L6S7-N676-HQ4M 
+-------------------------------------------------------------
+	REQUEST:
+INV2-VBPT-L6S7-N676-HQ4M
+
+	RESPONSE:
+{
+    "id": "INV2-VBPT-L6S7-N676-HQ4M",
+    ...
+}
+-------------------------------------------------------------
+```
 
 #### More Help
 
