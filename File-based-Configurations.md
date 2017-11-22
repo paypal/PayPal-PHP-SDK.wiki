@@ -39,6 +39,7 @@ First, create a file called `third.php` in your project root directory. You coul
     $redirectUrls->setReturnUrl("https://example.com/your_redirect_url.html")
         ->setCancelUrl("https://example.com/your_cancel_url.html");
 
+    $payment = new \PayPal\Api\Payment();
     $payment->setIntent('sale')
         ->setPayer($payer)
         ->setTransactions(array($transaction))
