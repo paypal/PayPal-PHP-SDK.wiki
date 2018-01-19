@@ -11,4 +11,4 @@ When caching is enabled, the PayPal PHP SDK stores the access token in a file pr
     * When using a relative path, the cache file is created relative to the .php file that is the entry point for this request. You can also provide an absolute path.
 
 > __PLEASE NOTE__    
-> We encourage you to take advantage of this feature which can reduce the number of calls by almost 50% for most use cases.  Also, please make sure you have proper write permissions to the caching directory on your hosting server.
+> We encourage you to take advantage of this feature which can reduce the number of calls by almost 50% for most use cases. **Please make sure you have proper write permissions to the caching directory on your hosting server.**
