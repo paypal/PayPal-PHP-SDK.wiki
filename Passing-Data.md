@@ -1,6 +1,6 @@
 In PayPal SDK, each object representation of JSON in Rest API, is represented as a PayPalModel Object. All these classes lives inside [[ \PayPal\Api | https://github.com/paypal/PayPal-PHP-SDK/tree/master/lib/PayPal ]] namespace. To send/receive any data from PayPal, you need to create an instance of respective PayPalModel, and use functions provided by the object, to make function calls like `create, delete, update, execute, list, etc.`
 
-As we saw in [[ Adding Configurations ]], we created an instance of `Payment` and use `set*` methods to insert data into `$payment` object. The other ways to inject similar data is as follows:
+As we saw in [[ Making-First-Call ]], we created an instance of `Payment` and use `set*` methods to insert data into `$payment` object. The other ways to inject similar data is as follows:
 
 ## JSON String
 
