@@ -1,5 +1,3 @@
-ELO
-
 **Getting Started**
 
 * [[ Home ]]
